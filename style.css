@@ -1,0 +1,33 @@
+.localstorage {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  display: flex;
+}
+.localstorage-sector {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.localstorage-sector_h2 {
+  font-weight: 500;
+  font-family: "Montserrat Alternates";
+}
+.localstorage-sector_name2 {
+  margin-top: 5px;
+}
+.localstorage-sector_num {
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+.localstorage-sector_button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-family: "Montserrat Alternates";
+  border-radius: 100px;
+  border: none;
+  background-color: rgb(0, 55, 55) a;
+  cursor: pointer;
+}/*# sourceMappingURL=style.css.map */
